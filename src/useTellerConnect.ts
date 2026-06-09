@@ -56,6 +56,7 @@ export const useTellerConnect = (options: TellerConnectOptions) => {
     options.applicationId,
     options.enrollmentId,
     options.connectToken,
+    options.nonce,
     productsString
   ]);
 
